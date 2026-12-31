@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After publishing, replace the example URL with your real sitemap URL:
+# Sitemap: https://YOUR-REAL-DOMAIN/sitemap.xml

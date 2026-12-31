@@ -1,0 +1,36 @@
+MUZAMMIL IQBAL — ENHANCED PORTFOLIO
+
+WHAT WAS IMPROVED
+- More detailed hero and About copy using your provided skills: HTML, CSS, JavaScript, Bootstrap and React.
+- Skill cards updated to remove outdated "React next goal" wording.
+- More descriptive Alpine Ascents project summary.
+- Added detailed front-end service cards.
+- Added a four-step project workflow section.
+- Added visible FAQ content with concise, answer-friendly responses.
+- Added FAQPage, Person and WebSite JSON-LD structured data.
+- Improved title, description, Open Graph and Twitter metadata.
+- Added skip navigation, accessible form labels and image alt text.
+- Kept the original dark forest-green visual direction and embedded images.
+
+REQUIRED BEFORE PUBLISHING
+1. Replace REPLACE_WITH_YOUR_LIVE_PORTFOLIO_URL in both Person and WebSite JSON-LD with your actual public HTTPS portfolio URL.
+2. Replace YOUR_EMAIL@example.com in the existing contact links and mailto form script with an email address you control.
+3. Add a canonical URL and og:url only after you know your final domain. Use the exact same HTTPS homepage URL.
+4. Replace the sitemap placeholder with your real homepage URL.
+5. Update robots.txt with the actual sitemap URL.
+6. Check all social links. GitHub is set to the profile URL present in your original file; add your real LinkedIn URL if you have one.
+7. Verify that all project descriptions accurately reflect your work. Add more project cards only when you have real demos or clearly label them as concepts.
+8. Test the contact form. It uses the visitor's email application (mailto), not a server-side form handler.
+
+SEO / AEO LAUNCH STEPS
+- Publish on a reliable host with HTTPS.
+- Verify the domain in Google Search Console.
+- Submit sitemap.xml.
+- Use URL Inspection to request indexing.
+- Test structured data with Google's Rich Results Test and Schema.org Validator.
+- Test mobile usability and Core Web Vitals.
+- Add descriptive case-study pages for real projects, with original text, screenshots and links to live demos/source code.
+- Keep contact, skills, education and project information accurate and current.
+
+IMPORTANT
+SEO and AEO improvements make the page easier for search engines and answer engines to understand. They cannot guarantee indexing, a Google ranking, a featured snippet, AI citation or a specific position. Ranking depends on competition, content quality, reputation, links, technical performance and many other factors. FAQ structured data does not guarantee a Google FAQ rich result.
